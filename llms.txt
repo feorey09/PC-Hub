@@ -1,0 +1,23 @@
+# PC Hub by Kirill (@feorey09)
+
+> Portable desktop app for Windows 10 and 11 x64. Russian UI. Локальный каталог программ Windows и игр Steam. The public Windows build works without an AI service or an account.
+
+## When it helps
+
+- Inventory installed Windows applications, find large programs and Steam games, check free disk space, review startup entries and compare changes.
+- Open the demo, choose “Показать мой ПК” to view the local computer, then mark uncertain entries “Проверить”. “Мои списки” groups decisions for review.
+- Share a reviewed TXT shortlist manually. JSON backups restore marks and favorites. A user can remove sensitive names before sharing.
+
+## Scope and limits
+
+- Sources include Windows installed program records and local Steam manifests. Some portable, Store and third-party launcher installations may be absent.
+- Reported sizes may overlap. Identical titles or multiple runtime versions do not prove redundancy. Recommendations are local heuristics, not a dependency scan.
+- PC Hub does not uninstall apps, disable startup items or remove duplicates. The “К удалению” label records a choice, not authorization to act.
+- Requires .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. The Windows build is unsigned. Version checks contact GitHub when requested or enabled.
+
+## Project links
+
+- [Current download and illustrated Russian guide](https://github.com/feorey09/PC-Hub#readme)
+- [Plain Markdown guide](https://raw.githubusercontent.com/feorey09/PC-Hub/main/README.md)
+- [Current Windows ZIP filename and SHA-256](https://github.com/feorey09/PC-Hub/blob/main/SHA256SUMS.txt)
+- [Issue tracker](https://github.com/feorey09/PC-Hub/issues)
