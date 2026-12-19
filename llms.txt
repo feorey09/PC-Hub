@@ -18,6 +18,7 @@
 
 ## Project links
 
+- [Full English guide with Russian button labels](https://github.com/feorey09/PC-Hub/blob/main/README.en.md)
 - [Current download and illustrated Russian guide](https://github.com/feorey09/PC-Hub#readme)
 - [Plain Markdown guide](https://raw.githubusercontent.com/feorey09/PC-Hub/main/README.md)
 - [Current Windows ZIP filename and SHA-256](https://github.com/feorey09/PC-Hub/blob/main/SHA256SUMS.txt)
