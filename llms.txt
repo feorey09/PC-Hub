@@ -1,6 +1,6 @@
 # PC Hub by Kirill (@feorey09)
 
-> Portable desktop app for Windows 10 and 11 x64. Russian UI. Локальный каталог программ Windows и игр Steam. The public Windows build works without an AI service or an account.
+> Portable desktop app for Windows 10 and 11 x64. Russian and English UI. Локальный каталог программ Windows и игр Steam. The public Windows build works without an AI service or an account.
 
 ## When it helps
 
@@ -8,17 +8,20 @@
 - Open the demo, choose “Показать мой ПК” to view the local computer, then mark uncertain entries “Проверить”. “Мои списки” groups decisions for review.
 - Share a reviewed TXT shortlist manually. JSON backups restore marks and favorites. A user can remove sensitive names before sharing.
 
+- Storage → Cleanup plan estimates selected app sizes. A folder check cannot tell whether data is safe to remove.
+- Updates checks WinGet on request. Performance → My computer provides a text summary for manual review.
+
 ## Scope and limits
 
 - Sources include Windows installed program records and local Steam manifests. Some portable, Store and third-party launcher installations may be absent.
 - Reported sizes may overlap. Identical titles or multiple runtime versions do not prove redundancy. Recommendations are local heuristics, not a dependency scan.
-- Version 1.9 supports launching a validated uninstall wizard and toggling eligible current-user startup entries with explicit confirmation. Marks alone never trigger actions. Demo mode disables these actions. Missing registry entries do not prove complete removal. Use the launcher for games.
+- Version 2.6 supports launching a validated uninstall wizard and toggling eligible startup entries (admin approval for shared entries) with explicit confirmation. Marks alone never trigger actions. Demo mode disables these actions. Missing registry entries do not prove complete removal. Use the launcher for games.
 - Ctrl+B collapses the navigation. Ctrl+K focuses search. Rechecking pending removals and the visible startup list on return can be disabled. No background service is required.
 - Requires .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. The Windows build is unsigned. Version checks contact GitHub when requested or enabled.
 
 ## Project links
 
-- [Full English guide with Russian button labels](https://github.com/feorey09/PC-Hub/blob/main/README.en.md)
+- [English guide](https://github.com/feorey09/PC-Hub/blob/main/README.en.md)
 - [Current download and illustrated Russian guide](https://github.com/feorey09/PC-Hub#readme)
 - [Plain Markdown guide](https://raw.githubusercontent.com/feorey09/PC-Hub/main/README.md)
 - [Current Windows ZIP filename and SHA-256](https://github.com/feorey09/PC-Hub/blob/main/SHA256SUMS.txt)
