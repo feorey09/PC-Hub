@@ -12,7 +12,8 @@
 
 - Sources include Windows installed program records and local Steam manifests. Some portable, Store and third-party launcher installations may be absent.
 - Reported sizes may overlap. Identical titles or multiple runtime versions do not prove redundancy. Recommendations are local heuristics, not a dependency scan.
-- PC Hub does not uninstall apps, disable startup items or remove duplicates. The “К удалению” label records a choice, not authorization to act.
+- Version 1.9 supports launching a validated uninstall wizard and toggling eligible current-user startup entries with explicit confirmation. Marks alone never trigger actions. Demo mode disables these actions. Missing registry entries do not prove complete removal. Use the launcher for games.
+- Ctrl+B collapses the navigation. Ctrl+K focuses search. Rechecking pending removals and the visible startup list on return can be disabled. No background service is required.
 - Requires .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. The Windows build is unsigned. Version checks contact GitHub when requested or enabled.
 
 ## Project links
