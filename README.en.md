@@ -1,23 +1,30 @@
 <p align="center"><a href="https://github.com/feorey09/PC-Hub#readme">Русский</a> &nbsp; / &nbsp; <strong>English</strong></p>
 
-<h1 align="center">PC Hub</h1>
-<p align="center"><strong>Which apps should you keep?</strong><br>Sort Windows apps and Steam games by size, flag unfamiliar items and estimate how much space you could reclaim.</p>
+<h1 align="center">PC Hub 3.0</h1>
+<p align="center"><strong>What should I keep on my PC?</strong><br>Find large Windows apps and Steam games. Check unfamiliar names and make a shortlist before uninstalling anything.</p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-2.6-win-x64.zip"><strong>⬇ Download PC Hub 2.6 · ZIP</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.0-win-x64.zip"><strong>↓ Download for Windows · ZIP</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
-![PC Hub demo with fictional applications](./demo.png)
+![PC Hub 3.0 in demo mode](./demo-en.png)
 
-## Try it in a minute
+## Your first five apps
 
-1. Extract the entire ZIP and run **PC-Hub → PC Hub.exe**. Select **Настройки → Язык / Language → English**. Try the fictional demo without an account, Codex or a subscription.
-2. Click **Show my PC** and sort the catalog by size. Open an unfamiliar app and check its publisher and location.
-3. Mark it **Keep**, **To review** or **For removal**. Find your decisions in **My lists** or export a TXT shortlist.
-4. Open **Storage → Cleanup plan**. Version 2.6 shows which entries count towards the estimate and which need review. Check folders separately. They may still contain mods or saves.
+1. Extract the entire ZIP and run **PC-Hub → PC Hub.exe**. The first screen uses fictional apps. No installation, account or AI subscription is required.
+2. Select **Show my PC**. In **Overview**, select **Review apps** to review up to five entries at a time. If you see **Open catalog**, pick a card yourself.
+3. Choose **Keep**, **To review** or **For removal**. If in doubt, save it for later. Undo your last mark in **Catalog** with **Ctrl+Z**.
+4. Open **My lists** to revisit your decisions or export a TXT shortlist. **Storage → Cleanup plan** shows what counts towards the estimated size.
 
 > [!IMPORTANT]
-> Marks never delete files. Space estimates are approximate. Two entries for the same game may belong to different accounts.
+> Marks never uninstall anything. Removing an app requires a separate confirmation. The size estimate can include overlapping entries.
+
+## Inside the catalog
+
+| Find large apps | Check one app |
+| --- | --- |
+| [![Catalog with sample games and utilities](./catalog-en.png)](./catalog-en.png) | [![App details and risks](./card-en.png)](./card-en.png) |
+| Use **Filters & view** to sort or switch layouts. Select cards to reveal group actions. | Check what the suggestion is based on. Review the search terms before opening Google. |
 
 ## How to uninstall an app
 
@@ -29,12 +36,14 @@ For a **Keep** entry, look for **Removal options…**. If the wizard is unavaila
 
 | View | What you can do |
 |---|---|
-| Startup | Click an entry for details. Changes apply at next sign-in. Shared entries need administrator approval. Protected entries are read-only. |
-| History | Compare catalog snapshots. A missing entry alone does not prove removal. |
-| Updates | Check for updates via WinGet and confirm supported packages individually. **Refresh catalog** only rescans the inventory. |
-| Performance | See up to five minutes of activity. Review and copy hardware specs under **My computer → Text for AI**. |
+| System → Startup | Click an entry for details. Changes apply at next sign-in. Shared entries need administrator approval. Protected entries are read-only. |
+| Overview → History | Compare catalog snapshots. A missing entry alone does not prove removal. |
+| Overview → Updates | Check for updates via WinGet and confirm supported packages individually. **Refresh catalog** only rescans the inventory. |
+| System → Performance | See up to five minutes of activity. Review and copy hardware specs under **My computer → Text for AI**. |
 
 **Ctrl+K** opens search. **Ctrl+B** collapses the sidebar.
+
+Switch languages in **Settings → Language**. Hover over the cat for a little surprise. You can hide it in Settings.
 
 <details>
 <summary><strong>How we checked two installations of one game</strong></summary>
@@ -64,7 +73,7 @@ The same principle applies to runtimes. Different games may need different versi
 
 ## Updates and privacy
 
-Back up your marks to JSON. Check for PC Hub updates in **Updates** and download the new ZIP. Close the app and extract the archive to a separate folder. The public edition stores preferences in `%LOCALAPPDATA%\PC Hub Public\WebView`.
+Choose **Catalog → Filters & view → Backup…** and save your marks as JSON. Check for PC Hub updates in **Updates** and download the new ZIP. Close the app and extract the archive to a separate folder. The public edition stores preferences in `%LOCALAPPDATA%\PC Hub Public\WebView`.
 
 The catalog stays on your PC. Version checks contact GitHub and app update checks use WinGet. Review Google queries before sending and remove private information before sharing lists.
 

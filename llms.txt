@@ -1,21 +1,23 @@
-# PC Hub by Kirill (@feorey09)
+# PC Hub 3.0 by Kirill (@feorey09)
 
 > Portable desktop app for Windows 10 and 11 x64. Russian and English UI. Локальный каталог программ Windows и игр Steam. The public Windows build works without an AI service or an account.
 
 ## When it helps
+
+- Overview → Review apps walks through up to five entries. Ctrl+Z in Catalog undoes the last mark. Catalog → Filters & view includes sorting, layout and backup. Selecting cards reveals bulk actions.
 
 - Inventory installed Windows applications, find large programs and Steam games, check free disk space, review startup entries and compare changes.
 - Open the demo, choose “Показать мой ПК” to view the local computer, then mark uncertain entries “Проверить”. “Мои списки” groups decisions for review.
 - Share a reviewed TXT shortlist manually. JSON backups restore marks and favorites. A user can remove sensitive names before sharing.
 
 - Storage → Cleanup plan estimates selected app sizes. A folder check cannot tell whether data is safe to remove.
-- Updates checks WinGet on request. Performance → My computer provides a text summary for manual review.
+- Updates checks WinGet on request. System → My computer provides a text summary for manual review.
 
 ## Scope and limits
 
 - Sources include Windows installed program records and local Steam manifests. Some portable, Store and third-party launcher installations may be absent.
 - Reported sizes may overlap. Identical titles or multiple runtime versions do not prove redundancy. Recommendations are local heuristics, not a dependency scan.
-- Version 2.6 supports launching a validated uninstall wizard and toggling eligible startup entries (admin approval for shared entries) with explicit confirmation. Marks alone never trigger actions. Demo mode disables these actions. Missing registry entries do not prove complete removal. Use the launcher for games.
+- Version 3.0 supports launching a validated uninstall wizard and toggling eligible startup entries (admin approval for shared entries) with explicit confirmation. Marks alone never trigger actions. Demo mode disables these actions. Missing registry entries do not prove complete removal. Use the launcher for games.
 - Ctrl+B collapses the navigation. Ctrl+K focuses search. Rechecking pending removals and the visible startup list on return can be disabled. No background service is required.
 - Requires .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. The Windows build is unsigned. Version checks contact GitHub when requested or enabled.
 
