@@ -1,13 +1,22 @@
 <p align="center"><a href="https://github.com/feorey09/PC-Hub#readme">Русский</a> &nbsp; / &nbsp; <strong>English</strong></p>
 
-<h1 align="center">PC Hub 3.0</h1>
-<p align="center"><strong>What should I keep on my PC?</strong><br>Find large Windows apps and Steam games. Check unfamiliar names and make a shortlist before uninstalling anything.</p>
+<h1 align="center">PC Hub 3.2</h1>
+<p align="center"><strong>Which Windows apps should you keep?</strong><br>See what takes up space, check what an unfamiliar app does and make three lists.<br><b>Keep · To review · For removal</b></p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.0-win-x64.zip"><strong>↓ Download for Windows · ZIP</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.2-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 430 KB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
-![PC Hub 3.0 in demo mode](./demo-en.png)
+![PC Hub 3.2 in demo mode](./demo-en.png)
+
+**Try it first.** Explore the demo without an account or AI subscription. Marking an app for removal only adds it to a list.
+
+### New in 3.2
+
+- **History** groups changes by day. Search for an app or a version to see when PC Hub noticed a change.
+- **Startup** shows all entries in one searchable list. Protected entries stay read-only.
+- **Settings** lets you transfer preferences to another PC and pick one of three cats.
+- **Cleanup plan** lists possible leftovers after supported uninstall checks. Review folders manually. A match can still contain files you need.
 
 ## Your first five apps
 
@@ -37,8 +46,8 @@ For a **Keep** entry, look for **Removal options…**. If the wizard is unavaila
 | View | What you can do |
 |---|---|
 | System → Startup | Click an entry for details. Changes apply at next sign-in. Shared entries need administrator approval. Protected entries are read-only. |
-| Overview → History | Compare catalog snapshots. A missing entry alone does not prove removal. |
-| Overview → Updates | Check for updates via WinGet and confirm supported packages individually. **Refresh catalog** only rescans the inventory. |
+| History | Compare catalog snapshots. A missing entry alone does not prove removal. |
+| Updates | Check for updates via WinGet and confirm supported packages individually. **Refresh catalog** only rescans the inventory. |
 | System → Performance | See up to five minutes of activity. Review and copy hardware specs under **My computer → Text for AI**. |
 
 **Ctrl+K** opens search. **Ctrl+B** collapses the sidebar.

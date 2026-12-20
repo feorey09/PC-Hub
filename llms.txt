@@ -1,6 +1,13 @@
-# PC Hub 3.0 by Kirill (@feorey09)
+# PC Hub 3.2 by Kirill (@feorey09)
 
 > Portable desktop app for Windows 10 and 11 x64. Russian and English UI. Локальный каталог программ Windows и игр Steam. The public Windows build works without an AI service or an account.
+
+[Windows x64 ZIP](https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.2-win-x64.zip) · [SHA-256](https://github.com/feorey09/PC-Hub/blob/main/SHA256SUMS.txt)
+
+## Changes in 3.2
+
+- Search history by app name or version. Timestamps refer to scans. Startup now has one searchable list.
+- Transfer preferences via JSON. Marks and favorites use a separate backup. Possible leftovers are suggestions for manual review only.
 
 ## When it helps
 
@@ -17,7 +24,7 @@
 
 - Sources include Windows installed program records and local Steam manifests. Some portable, Store and third-party launcher installations may be absent.
 - Reported sizes may overlap. Identical titles or multiple runtime versions do not prove redundancy. Recommendations are local heuristics, not a dependency scan.
-- Version 3.0 supports launching a validated uninstall wizard and toggling eligible startup entries (admin approval for shared entries) with explicit confirmation. Marks alone never trigger actions. Demo mode disables these actions. Missing registry entries do not prove complete removal. Use the launcher for games.
+- Version 3.2 supports launching a validated uninstall wizard and toggling eligible startup entries (admin approval for shared entries) with explicit confirmation. Marks alone never trigger actions. Demo mode disables these actions. Missing registry entries do not prove complete removal. Use the launcher for games.
 - Ctrl+B collapses the navigation. Ctrl+K focuses search. Rechecking pending removals and the visible startup list on return can be disabled. No background service is required.
 - Requires .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. The Windows build is unsigned. Version checks contact GitHub when requested or enabled.
 
