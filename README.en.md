@@ -1,22 +1,33 @@
 <p align="center"><a href="https://github.com/feorey09/PC-Hub#readme">Русский</a> &nbsp; / &nbsp; <strong>English</strong></p>
 
-<h1 align="center">PC Hub 3.2</h1>
+<h1 align="center">PC Hub 3.3</h1>
 <p align="center"><strong>Which Windows apps should you keep?</strong><br>See what takes up space, check what an unfamiliar app does and make three lists.<br><b>Keep · To review · For removal</b></p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.2-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 430 KB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.3-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 459 KB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
-![PC Hub 3.2 in demo mode](./demo-en.png)
+![PC Hub 3.3 in demo mode](./demo-en.png)
 
 **Try it first.** Explore the demo without an account or AI subscription. Marking an app for removal only adds it to a list.
 
-### New in 3.2
+### New in 3.3
 
-- **History** groups changes by day. Search for an app or a version to see when PC Hub noticed a change.
-- **Startup** shows all entries in one searchable list. Protected entries stay read-only.
-- **Settings** lets you transfer preferences to another PC and pick one of three cats.
-- **Cleanup plan** lists possible leftovers after supported uninstall checks. Review folders manually. A match can still contain files you need.
+- **Clean up Downloads.** Move multiple installers to the Recycle Bin with one confirmation. No need to mark them for removal first.
+- **History → Bin and uninstalls.** Search by name to see confirmed actions performed through PC Hub.
+- **Automatic refresh.** The catalog refreshes once after a batch finishes.
+- **Games.** Add a shortcut by selecting a trusted game executable. Removing a shortcut leaves the game installed.
+
+<details>
+<summary><strong>How to recycle installers and restore them</strong></summary>
+
+Open Storage → Cleanup plan → Choose installers… and select one or more Setup or Installer files in Downloads. Check the paths and confirm the batch. Installed apps stay in place. Restore files from the result window during this session or use Restore in the Windows Recycle Bin later. Emptying the bin removes this option.
+
+Disk space is reclaimed when the bin is emptied. Uninstalling an app is a separate action. The Recycle Bin cannot undo an uninstall.
+
+![Activity history with fictional examples](./history-en.png)
+
+</details>
 
 ## Your first five apps
 
