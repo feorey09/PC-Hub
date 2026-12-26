@@ -1,43 +1,32 @@
 <p align="center"><a href="https://github.com/feorey09/PC-Hub#readme">Русский</a> &nbsp; / &nbsp; <strong>English</strong></p>
 
-<h1 align="center">PC Hub 3.3</h1>
+<h1 align="center">PC Hub 3.4.3</h1>
 <p align="center"><strong>Which Windows apps should you keep?</strong><br>See what takes up space, check what an unfamiliar app does and make three lists.<br><b>Keep · To review · For removal</b></p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.3-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 459 KB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.3-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
-![PC Hub 3.3 in demo mode](./demo-en.png)
+![PC Hub 3.4.3 in demo mode](./demo-en.png)
 
 **Try it first.** Explore the demo without an account or AI subscription. Marking an app for removal only adds it to a list.
 
-### New in 3.3
+## First check
 
-- **Clean up Downloads.** Move multiple installers to the Recycle Bin with one confirmation. No need to mark them for removal first.
-- **History → Bin and uninstalls.** Search by name to see confirmed actions performed through PC Hub.
-- **Automatic refresh.** The catalog refreshes once after a batch finishes.
-- **Games.** Add a shortcut by selecting a trusted game executable. Removing a shortcut leaves the game installed.
+1. Extract the entire ZIP and run **PC-Hub → PC Hub.exe**. The first screen shows sample data. Choose **Настройки → Язык → English** if needed.
+2. Select **Check PC** on the overview. PC Hub refreshes the catalog and compares installers directly in your default Downloads folder.
+3. Review the file that stays, uncheck any copies you want to keep, then select **Recycle…**. Confirm once for the group.
+4. Use **Restore files** before closing PC Hub. Later, use the Windows Recycle Bin until it is emptied.
 
-<details>
-<summary><strong>How to recycle installers and restore them</strong></summary>
+![Cleanup plan with sample files](./plan-en.png)
 
-Open Storage → Cleanup plan → Choose installers… and select one or more Setup or Installer files in Downloads. Check the paths and confirm the batch. Installed apps stay in place. Restore files from the result window during this session or use Restore in the Windows Recycle Bin later. Emptying the bin removes this option.
+**Why these files?** Copies match in both size and SHA-256. PC Hub checks them again before moving them. Matching names alone are insufficient. Moving files to the Recycle Bin does not itself free disk space.
 
-Disk space is reclaimed when the bin is emptied. Uninstalling an app is a separate action. The Recycle Bin cannot undo an uninstall.
+The check covers EXE and MSI files with installer-like names, up to 1 GiB per file, 2 GiB per comparison pass and 100 files per batch. Subfolders are excluded. An empty plan means no eligible copies were found within these limits.
 
-![Activity history with fictional examples](./history-en.png)
+## Review your programs
 
-</details>
-
-## Your first five apps
-
-1. Extract the entire ZIP and run **PC-Hub → PC Hub.exe**. The first screen uses fictional apps. No installation, account or AI subscription is required.
-2. Select **Show my PC**. In **Overview**, select **Review apps** to review up to five entries at a time. If you see **Open catalog**, pick a card yourself.
-3. Choose **Keep**, **To review** or **For removal**. If in doubt, save it for later. Undo your last mark in **Catalog** with **Ctrl+Z**.
-4. Open **My lists** to revisit your decisions or export a TXT shortlist. **Storage → Cleanup plan** shows what counts towards the estimated size.
-
-> [!IMPORTANT]
-> Marks never uninstall anything. Removing an app requires a separate confirmation. The size estimate can include overlapping entries.
+Open **Catalog** and select an app to see what it does. Review your choices in **My lists**. Marks never uninstall anything. Press **Ctrl+Z** in the catalog to undo the last mark.
 
 ## Inside the catalog
 
