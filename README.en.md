@@ -4,6 +4,7 @@
 <p align="center"><strong>Which apps take up the most disk space?</strong><br>Review large Windows apps and games, check what unfamiliar components do and find identical installers in Downloads.</p>
 <p align="center">
 <a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.4-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://feorey09.github.io/PC-Hub/">Website (Russian)</a> &nbsp; · &nbsp; <a href="https://github.com/feorey09/PC-Hub/releases/tag/v3.4.4">Release notes and files</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 

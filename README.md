@@ -4,6 +4,7 @@
 <p align="center"><strong>Какие программы занимают место на диске и что можно удалить?</strong><br>PC Hub покажет крупные программы и игры, объяснит назначение известных компонентов и найдёт одинаковые установщики в «Загрузках». Решение остаётся за тобой.</p>
 <p align="center">
 <a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.4-win-x64.zip"><strong>↓ Скачать для Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://feorey09.github.io/PC-Hub/">Сайт PC Hub</a> &nbsp; · &nbsp; <a href="https://github.com/feorey09/PC-Hub/releases/tag/v3.4.4">Релиз и файлы</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
