@@ -1,11 +1,13 @@
 <p align="center"><a href="https://github.com/feorey09/PC-Hub#readme">Русский</a> &nbsp; / &nbsp; <strong>English</strong></p>
 
-<h1 align="center">PC Hub 3.4.4</h1>
-<p align="center"><strong>Which Windows apps should you keep?</strong><br>See what takes up space, check what an unfamiliar app does and make three lists.<br><b>Keep · To review · For removal</b></p>
+<h1 align="center">PC Hub 3.4.4 — Windows app inventory and duplicate installer cleanup</h1>
+<p align="center"><strong>Which apps take up the most disk space?</strong><br>Review large Windows apps and games, check what unfamiliar components do and find identical installers in Downloads.</p>
 <p align="center">
 <a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.4-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
+
+**Free to use, no account required.** Extract the whole ZIP. This build is unsigned. [Verify the download](#verify-the-download).
 
 ![PC Hub 3.4.4 in demo mode](./demo-en.png)
 
@@ -13,7 +15,15 @@ Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; P
 
 **New in 3.4.4** · See the largest apps and games directly on the overview. Once you mark an item, select a group to open its filtered catalog in one click.
 
-## First check
+## Where to start
+
+| Goal | First step |
+| --- | --- |
+| See which apps take up space | Look at the largest apps and games on the home screen. Sizes may be estimates. |
+| Decide whether to remove a program | Read the warnings on its catalog card. If dependencies are unclear, mark it for review. |
+| Clean up duplicate installers | Check the PC and confirm which copy will stay in Downloads. |
+
+## Find duplicate installers in Downloads
 
 1. Extract the entire ZIP and run **PC-Hub → PC Hub.exe**. The first screen shows sample data. Choose **Настройки → Язык → English** if needed.
 2. Select **Check PC** on the overview. PC Hub refreshes the catalog and compares installers directly in your default Downloads folder.
@@ -81,6 +91,10 @@ The same principle applies to runtimes. Different games may need different versi
 - **History** compares identifiers, versions and sizes. The profile keeps up to ten scans with changes and up to 30 dates of free-space history.
 
 </details>
+
+## Verify the download
+
+Run `Get-FileHash .\PC-Hub-3.4.4-win-x64.zip` in PowerShell from the download folder. Compare SHA-256 with the [published checksum](./SHA256SUMS.txt). If they differ, do not launch the app. A matching hash confirms the file matches the published archive. It does not replace a digital signature.
 
 ## Updates and privacy
 
