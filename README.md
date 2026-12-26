@@ -1,15 +1,17 @@
 <p align="center"><strong>Русский</strong> &nbsp; / &nbsp; <a href="https://github.com/feorey09/PC-Hub/blob/main/README.en.md">English</a></p>
 
-<h1 align="center">PC Hub 3.4.3</h1>
+<h1 align="center">PC Hub 3.4.4</h1>
 <p align="center"><strong>Что оставить на ПК, а что можно удалить?</strong><br>Узнай, что занимает место, разберись с незнакомыми программами и собери три списка.<br><b>Оставить · Проверить · К удалению</b></p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.3-win-x64.zip"><strong>↓ Скачать для Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.4-win-x64.zip"><strong>↓ Скачать для Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
-![Главная PC Hub 3.4.3 в деморежиме](./demo.png)
+![Главная PC Hub 3.4.4 в деморежиме](./demo.png)
 
 **Начни с демо.** Для работы не нужны аккаунт, Codex или подписка. Отметка «К удалению» только добавляет программу в список.
+
+**Новое в 3.4.4** · На главной сразу видны самые крупные программы и игры. Когда появятся отметки, нажми на нужную группу, чтобы сразу открыть её в каталоге.
 
 ## Первая проверка
 

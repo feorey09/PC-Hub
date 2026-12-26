@@ -1,15 +1,17 @@
 <p align="center"><a href="https://github.com/feorey09/PC-Hub#readme">Русский</a> &nbsp; / &nbsp; <strong>English</strong></p>
 
-<h1 align="center">PC Hub 3.4.3</h1>
+<h1 align="center">PC Hub 3.4.4</h1>
 <p align="center"><strong>Which Windows apps should you keep?</strong><br>See what takes up space, check what an unfamiliar app does and make three lists.<br><b>Keep · To review · For removal</b></p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.3-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.4-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
-![PC Hub 3.4.3 in demo mode](./demo-en.png)
+![PC Hub 3.4.4 in demo mode](./demo-en.png)
 
 **Try it first.** Explore the demo without an account or AI subscription. Marking an app for removal only adds it to a list.
+
+**New in 3.4.4** · See the largest apps and games directly on the overview. Once you mark an item, select a group to open its filtered catalog in one click.
 
 ## First check
 
