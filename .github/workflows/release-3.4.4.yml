@@ -1,0 +1,39 @@
+name: Publish verified PC Hub 3.4.4
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-3.4.4.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'feorey09/PC-Hub'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the original archive and publish it unchanged
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: feorey09/PC-Hub
+          SOURCE: 233da044922bd6301195deb95936708286acbc53
+        shell: bash
+        run: |
+          set -euo pipefail
+          if gh release view v3.4.4 >/dev/null 2>&1; then exit 0; fi
+          file=PC-Hub-3.4.4-win-x64.zip
+          for asset in "$file" SHA256SUMS.txt; do
+            curl -fsSL --retry 2 "https://raw.githubusercontent.com/$GH_REPO/$SOURCE/$asset" -o "$asset"
+          done
+          echo "c70281e1757b3855aa67e5e3598cd66b518f3d87b007da20a96fddb3a8829cee  $file" | sha256sum -c -
+          sha256sum --strict -c SHA256SUMS.txt
+          unzip -tq "$file"
+          cat > notes.md <<'END'
+          **Windows 10 / 11 x64 · Русский / English**
+
+          Скачайте **PC-Hub-3.4.4-win-x64.zip** из Assets. Распакуйте архив целиком и откройте PC Hub.exe. В этой версии крупные программы и игры видны на главной, а группы отметок открывают соответствующие списки. Одна отметка ничего не удаляет.
+
+          Для обновления сохраните копию отметок, закройте PC Hub и распакуйте ZIP в новую папку. Нужны .NET Framework 4.8 и WebView2 Runtime. Сборка без цифровой подписи. Сверьте SHA-256 с приложенным файлом. Если Windows блокирует запуск, не отключайте защиту.
+
+          Download **PC-Hub-3.4.4-win-x64.zip** from Assets and extract all files. The home screen shows large apps and games and opens marked lists directly. This build is unsigned. Check the SHA-256 before launching. [English guide](https://github.com/feorey09/PC-Hub/blob/main/README.en.md).
+          END
+          gh release create v3.4.4 "$file" SHA256SUMS.txt --target "$SOURCE" --title "PC Hub 3.4.4 · Windows x64" --notes-file notes.md
