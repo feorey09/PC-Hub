@@ -105,6 +105,12 @@ Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; P
 
 Нужны .NET Framework 4.8 и [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). Сборка без цифровой подписи. Если Windows блокирует запуск, не отключай защиту.
 
+## Как помочь проекту
+
+[Предложить идею](https://github.com/feorey09/PC-Hub/issues/new?template=idea.md) · [Сообщить об ошибке](https://github.com/feorey09/PC-Hub/issues/new?template=bug.md) · [Посмотреть обсуждения](https://github.com/feorey09/PC-Hub/issues)
+
+Для полезного отзыва хватит пары предложений. Например, какая подсказка оказалась непонятной и что ты хотел узнать. Если PC Hub ошибся в назначении программы, напиши её название и текст подсказки.
+
 **Автор — [Кирилл · @feorey09](https://github.com/feorey09)**. Создано с помощью ИИ. Если нашёл ошибку, укажи версию Windows и шаги для повторения. Не прикладывай личные пути, пароли или полный каталог.
 
 ---

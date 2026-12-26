@@ -105,6 +105,12 @@ The catalog stays on your PC. Version checks contact GitHub and app update check
 
 Requires .NET Framework 4.8 and [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/). The build is unsigned. If Windows blocks it, keep protection enabled.
 
+## Help improve PC Hub
+
+[Suggest an improvement](https://github.com/feorey09/PC-Hub/issues/new?template=idea.md) · [Report a bug](https://github.com/feorey09/PC-Hub/issues/new?template=bug.md) · [Browse issues](https://github.com/feorey09/PC-Hub/issues)
+
+A few sentences are enough. What were you trying to do? Which step or explanation got in the way? For a misclassified app, include its public name and what the card said.
+
 **Created by [Kirill · @feorey09](https://github.com/feorey09)** with AI assistance. When reporting an issue, include your Windows version and steps to reproduce it. Keep private paths, passwords and full catalogs out of reports.
 
 ---
