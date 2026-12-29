@@ -1,0 +1,27 @@
+name: Publish PC Hub 3.4.5
+on:
+  push:
+    branches: [publish-3.4.5]
+    paths: [.github/workflows/publish-345.yml]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'feorey09/PC-Hub'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify and publish the tested build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: feorey09/PC-Hub
+        run: |
+          set -euo pipefail
+          commit=ac0b667f31dda7960757c5a199a5a8ff602fc961
+          file=PC-Hub-3.4.5-win-x64.zip
+          curl -fsSLo "$file" "https://raw.githubusercontent.com/feorey09/PC-Hub/$commit/$file"
+          echo "c2ccde250fce6ada50ad4fa5d941dde3b25b0649f6df69928f63634641160934  $file" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          gh release create v3.4.5 "$file" SHA256SUMS.txt --target "$commit" --title "PC Hub 3.4.5 · Windows x64" --notes "Распакуйте ZIP в отдельную папку и откройте PC Hub.exe. Каждая отправка в корзину теперь сохраняется отдельно до закрытия PC Hub. При совпадении путей восстанавливайте файлы по одному. Занятые имена пропускаются.
+
+          Extract the ZIP to a separate folder and open PC Hub.exe. Each move to the Recycle Bin now has its own recovery entry during the session. Restore files with matching paths individually. Occupied destinations are skipped." --latest

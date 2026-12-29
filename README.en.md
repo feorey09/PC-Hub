@@ -1,10 +1,10 @@
 <p align="center"><a href="https://github.com/feorey09/PC-Hub#readme">Русский</a> &nbsp; / &nbsp; <strong>English</strong></p>
 
-<h1 align="center">PC Hub 3.4.5 — Windows app inventory and duplicate installer cleanup</h1>
+<h1 align="center">PC Hub 3.4.4 — Windows app inventory and duplicate installer cleanup</h1>
 <p align="center"><strong>Which apps take up the most disk space?</strong><br>Review large Windows apps and games, check what unfamiliar components do and find identical installers in Downloads.</p>
 <p align="center">
-<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.5-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 493 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
-<a href="https://feorey09.github.io/PC-Hub/">Website (Russian)</a><br>
+<a href="https://raw.githubusercontent.com/feorey09/PC-Hub/main/PC-Hub-3.4.4-win-x64.zip"><strong>↓ Download for Windows x64 · ZIP · 480 KiB</strong></a> &nbsp; · &nbsp; <a href="./SHA256SUMS.txt">SHA-256</a><br>
+<a href="https://feorey09.github.io/PC-Hub/">Website (Russian)</a> &nbsp; · &nbsp; <a href="https://github.com/feorey09/PC-Hub/releases/tag/v3.4.4">Release notes and files</a><br>
 Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; Portable
 </p>
 
@@ -14,7 +14,7 @@ Windows 10 / 11 x64 &nbsp; · &nbsp; Русский / English &nbsp; · &nbsp; P
 
 **Try it first.** Explore the demo without an account or AI subscription. Marking an app for removal only adds it to a list.
 
-**New in 3.4.5** · Each move to the Recycle Bin gets its own restore entry until you close PC Hub. If two files shared a path, restore them individually. Move the first restored copy elsewhere before restoring the second. PC Hub skips occupied destinations.
+**New in 3.4.4** · See the largest apps and games directly on the overview. Once you mark an item, select a group to open its filtered catalog in one click.
 
 ## Where to start
 
@@ -58,7 +58,7 @@ For a **Keep** entry, look for **Removal options…**. If the wizard is unavaila
 
 | View | What you can do |
 |---|---|
-| Startup | Click an entry for details. Changes apply at next sign-in. Shared entries need administrator approval. Protected entries are read-only. |
+| System → Startup | Click an entry for details. Changes apply at next sign-in. Shared entries need administrator approval. Protected entries are read-only. |
 | History | Compare catalog snapshots. A missing entry alone does not prove removal. |
 | Updates | Check for updates via WinGet and confirm supported packages individually. **Refresh catalog** only rescans the inventory. |
 | System → Performance | See up to five minutes of activity. Review and copy hardware specs under **My computer → Text for AI**. |
@@ -95,7 +95,7 @@ The same principle applies to runtimes. Different games may need different versi
 
 ## Verify the download
 
-Run `Get-FileHash .\PC-Hub-3.4.5-win-x64.zip` in PowerShell from the download folder. Compare SHA-256 with the [published checksum](./SHA256SUMS.txt). If they differ, do not launch the app. A matching hash confirms the file matches the published archive. It does not replace a digital signature.
+Run `Get-FileHash .\PC-Hub-3.4.4-win-x64.zip` in PowerShell from the download folder. Compare SHA-256 with the [published checksum](./SHA256SUMS.txt). If they differ, do not launch the app. A matching hash confirms the file matches the published archive. It does not replace a digital signature.
 
 ## Updates and privacy
 
